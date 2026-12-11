@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /marketing/agenda
+Disallow: /bienestar/agenda
 
 User-agent: GPTBot
 Allow: /
